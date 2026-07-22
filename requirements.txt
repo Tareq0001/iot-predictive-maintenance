@@ -1,5 +1,5 @@
-# For the MVP, no external libraries are needed.
-# Real implementation might use:
-# scikit-learn
-# pandas
-# paho-mqtt
+numpy
+scikit-learn
+pandas
+pytest
+python-dotenv

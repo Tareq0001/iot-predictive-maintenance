@@ -1,6 +1,7 @@
-﻿venv/
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
 .env
-.DS_Store
-node_modules/
+venv/
+env/
+.pytest_cache/
